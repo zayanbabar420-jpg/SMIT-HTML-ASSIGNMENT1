@@ -1,0 +1,2 @@
+# SMIT-HTML-ASSIGNMENT1
+Html practice 
